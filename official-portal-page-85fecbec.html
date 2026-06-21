@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南宫28指引 · 简明访问提醒</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+            background: #f7f9fc;
+            color: #1e2a3a;
+            line-height: 1.8;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 1.5rem;
+        }
+
+        .page {
+            max-width: 700px;
+            width: 100%;
+            margin: 2rem auto 3rem;
+            background: #ffffff;
+            border-radius: 36px;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.02), 0 2px 6px rgba(0, 0, 0, 0.02);
+            transition: box-shadow 0.2s;
+        }
+
+        /* 标题层级 */
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.4rem;
+            color: #0f1a2b;
+            line-height: 1.2;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #5a6f87;
+            margin-bottom: 2.5rem;
+            border-left: 3px solid #d0dae8;
+            padding-left: 1.2rem;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 500;
+            margin: 2.2rem 0 1rem 0;
+            color: #1c2a3d;
+            letter-spacing: -0.01em;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #2b3b4f;
+        }
+
+        .highlight {
+            background: #f0f3f9;
+            padding: 0.1rem 0.3rem;
+            border-radius: 4px;
+            font-weight: 450;
+        }
+
+        /* 特点列表：温和卡片 */
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
+            margin: 1.8rem 0;
+        }
+
+        .feature-item {
+            background: #f4f7fd;
+            border-radius: 20px;
+            padding: 1.1rem 1.6rem;
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+            transition: background 0.15s;
+        }
+
+        .feature-item:hover {
+            background: #edf2fa;
+        }
+
+        .feature-marker {
+            font-weight: 500;
+            color: #2d4f7a;
+            font-size: 1.1rem;
+            min-width: 2.2rem;
+        }
+
+        .feature-text {
+            flex: 1;
+            color: #1f3146;
+        }
+
+        .feature-text strong {
+            font-weight: 550;
+            color: #0b1b30;
+        }
+
+        /* 引用 / 提醒框 */
+        .notice-box {
+            background: #f2f5fa;
+            border-radius: 24px;
+            padding: 1.4rem 1.8rem;
+            margin: 2rem 0 1rem;
+            border: 1px solid #e2e9f2;
+        }
+
+        .notice-box p {
+            margin-bottom: 0.4rem;
+        }
+
+        .notice-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .small-meta {
+            color: #647a94;
+            font-size: 0.9rem;
+        }
+
+        /* 链接样式 */
+        a {
+            color: #1d4e89;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s, color 0.2s;
+            font-weight: 450;
+        }
+
+        a:hover {
+            color: #0a325c;
+            border-bottom: 1px solid #1d4e89;
+        }
+
+        /* 结尾 */
+        .closing {
+            margin-top: 2.8rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #e2eaf2;
+            font-size: 0.95rem;
+            color: #3a506b;
+        }
+
+        .closing p {
+            margin-bottom: 0.6rem;
+        }
+
+        /* 响应式 */
+        @media (max-width: 600px) {
+            .page {
+                padding: 2rem 1.2rem;
+                border-radius: 28px;
+                margin: 1.2rem auto;
+            }
+
+            h1 {
+                font-size: 1.9rem;
+            }
+
+            .feature-item {
+                padding: 0.9rem 1.2rem;
+                flex-direction: column;
+                gap: 0.3rem;
+            }
+
+            .feature-marker {
+                min-width: auto;
+            }
+
+            .subhead {
+                font-size: 0.9rem;
+                padding-left: 1rem;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .page {
+                padding: 1.5rem 0.9rem;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .notice-box {
+                padding: 1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <h1>步入南宫28 · 一份简明指南</h1>
+    <div class="subhead">从开始到日常，温和地提醒几个值得留意的细节</div>
+
+    <p>
+        有时我们只是想快速找到一个落脚点——一个信息清晰、路径直接的线上站点。<strong class="highlight">南宫28</strong>
+        就是这样一处地方。它并非某种喧嚣的广场，更像一本翻到中间章节的书，安定、有序，不急于展示所有页。
+    </p>
+
+    <p>
+        如果你初次听说「南宫28」，或只是偶尔路过，下面的几点或许能帮你节省一些摸索的时间。我们试着把最常遇到的问题，提前放在这里。
+    </p>
+
+    <h2>· 几个值得了解的特点</h2>
+
+    <div class="feature-grid">
+        <div class="feature-item">
+            <span class="feature-marker">01</span>
+            <span class="feature-text"><strong>结构简单</strong> —— 板块划分清楚，不需要反复点击才能找到想要的内容。首页即入口，不藏不绕。</span>
+        </div>
+        <div class="feature-item">
+            <span class="feature-marker">02</span>
+            <span class="feature-text"><strong>信息更新平缓</strong> —— 没有频繁弹窗或嘈杂的推送，内容以实用为主，适合安静浏览。</span>
+        </div>
+        <div class="feature-item">
+            <span class="feature-marker">03</span>
+            <span class="feature-text"><strong>访问稳定</strong> —— 在常见的网络环境下都可以顺畅打开，链接不易失效。建议收藏主页面以便后续快速定位。</span>
+        </div>
+        <div class="feature-item">
+            <span class="feature-marker">04</span>
+            <span class="feature-text"><strong>细节克制</strong> —— 字体、间距、配色都偏温和，没有刺眼的对比，长时间阅读也不容易疲劳。</span>
+        </div>
+    </div>
+
+    <p>
+        当然，特点终究需要亲自体验。如果你愿意，可以从<a href="https://official-portal-nangong28.com">南宫28</a>开始，花几分钟四处看看。页面加载速度通常不错，初次打开时建议稍等片刻让内容完整渲染。
+    </p>
+
+    <h2>· 几个容易被忽略的提醒</h2>
+
+    <div class="notice-box">
+        <p><strong>🔹 关于链接与浏览器</strong><br>
+        部分浏览器可能会对非 HTTPS 的旧链接标记警告，但南宫28使用的就是现代加密连接，地址栏小锁是正常的。如果页面样式偶尔显示异常，可以尝试刷新或清除缓存。</p>
+        <p><strong>🔹 关于收藏与回访</strong><br>
+        建议直接收藏主页地址，而不是依赖第三方聚合页面。一些外部站点可能使用过时的镜像链接，只有官方站点的信息最及时。直接记住 <a href="https://official-portal-nangong28.com">南宫28</a> 的域名是最好的方式。</p>
+        <p><strong>🔹 关于移动端</strong><br>
+        页面适配了窄屏和宽屏，在手机上阅读同样舒适。如果遇到横竖屏切换后布局偏移，旋转屏幕后会自动调整。</p>
+    </div>
+
+    <p>
+        另外，一个常被问起的事：是否需要注册或登录才能查看主要内容？答案是不必。南宫28的大部分信息都对访客开放，某些特定功能可能需要账号，但浏览首页和基础页面完全自由。
+    </p>
+
+    <h2>· FAQ 摘要 · 快速参考</h2>
+
+    <p><strong>Q：页面加载慢怎么办？</strong><br>
+    A：先检查本地网络，或更换一个时间段再试。南宫28的服务器响应普遍稳定，但跨地区访问可能会偶有延迟。</p>
+
+    <p><strong>Q：某些链接点不开？</strong><br>
+    A：可能是临时维护或网络波动。建议隔几小时再试，同时留意官方页面是否有公告。也可以直接通过 <a href="https://official-portal-nangong28.com">南宫28</a> 主页的导航栏探索其他入口。</p>
+
+    <p><strong>Q：页面文字太小或太大？</strong><br>
+    A：使用浏览器自带的缩放功能即可（Ctrl + 滚轮 / 捏合手势）。页面采用相对单位，缩放后布局仍能保持。</p>
+
+    <p><strong>Q：为什么和其他站点看起来风格不同？</strong><br>
+    A：南宫28选择了更内敛的设计语言，不追逐流行的视觉轰炸。这并非疏漏，而是一种有意的取舍。</p>
+
+    <div class="closing">
+        <p>最后想说的是，线上世界很大，找到一个让人感到放松的站点并不容易。</p>
+        <p>南宫28或许不会改变你的生活，但它愿意成为那个不打扰、不催促、稳定存在的地方。如果某天你想起它，它就在那里，还是老样子。</p>
+        <p>—— 愿浏览愉快。</p>
+        <p class="small-meta" style="margin-top: 0.8rem;">页面由独立作者维护 · 内容仅供指引 · 版本 2025</p>
+    </div>
+</div>
+</body>
+</html>
